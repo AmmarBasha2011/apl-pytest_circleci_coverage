@@ -1,0 +1,20 @@
+{
+  "name": "pytest_circleci_coverage",
+  "package": "pytest_circleci_coverage",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_circleci_coverage — مكتبة pytest_circleci_coverage للغة APL للغة APL",
+  "description": "مكتبة pytest_circleci_coverage للغة APL. كلمات عربية للغة APL تلف حزمة pytest_circleci_coverage.",
+  "entry": "pytest_circleci_coverage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest_circleci_coverage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_circleci_coverage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_circleci_coverage"
+}
