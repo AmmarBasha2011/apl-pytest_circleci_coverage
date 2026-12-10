@@ -3,7 +3,7 @@
  "package": "pytest_circleci_coverage",
  "version": "1.0.0",
  "title": "مكتبة pytest_circleci_coverage للغة APL",
- "description": "مكتبة pytest_circleci_coverage للغة APL. كلمات عربية للغة APL تلف حزمة pytest_circleci_coverage.",
+ "description": "تغطية اختبارات لخدمة CircleCI بأسماء عربية: الجمع والرفع.",
  "entry": "pytest_circleci_coverage_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
